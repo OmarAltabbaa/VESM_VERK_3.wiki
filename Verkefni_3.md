@@ -21,3 +21,11 @@
 [arduino1 kóði](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/verk3.3.ino)
 
 [python1 kóði](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/verk3.3.py)
+
+# 3.4:
+
+## kóði 
+
+[python2 kóði](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/verk3.4.py)
+
+![mynd](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/Verk3.4.jpeg)
