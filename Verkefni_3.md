@@ -41,3 +41,14 @@
 
 
 [python kóði](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/verk3.5.py)
+
+
+# 3.9 
+
+## mynd 
+
+![mynd](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/verk3.9.jpg)
+
+[trans kóði](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/tran.py)
+
+[rev kóði](https://github.com/OmarAltabbaa/VESM_VERK_3/blob/main/rsv.py)
