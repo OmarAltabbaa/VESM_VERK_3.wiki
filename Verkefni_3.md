@@ -69,6 +69,9 @@
 * Engar villuleiðbeiningar.
 * SPI þarf venjulega aðskilin SS línur við hvern þræll, sem getur verið vandasamt ef þörf er á fjölmörgum þrælum.
 
+## 2.Hvenær er betra að nota SPI fremur en Serial Ports (TX og RX)?
+* SPI is better for high speed and lower power applications. It is also better when you need to use multiple slaves. It is better able to synchronize information it sends and is able to send and receive at the same time.
+
 ## 3.Hver er helsti munurinn á SPI og I2C og hvenær myndir þú frekar nota SPI?
 ### I2C                                                                                                                     
     1. I2C can be multi-master and multi-slave, which means there can be more than one master and slave attached to the I2C bus.
